@@ -112,7 +112,7 @@ export function Hero() {
             {/* Mobile-only avatar */}
             <motion.div variants={fadeUp} className="lg:hidden mb-6">
               <img
-                src={`${import.meta.env.BASE_URL}images/portrait.png`}
+                src={`${import.meta.env.BASE_URL}images/portrait.webp`}
                 alt="Pankaj Kumar Verma"
                 width={96}
                 height={96}
@@ -231,7 +231,7 @@ export function Hero() {
                 }}
               >
                 <img
-                  src={`${import.meta.env.BASE_URL}images/portrait.png`}
+                  src={`${import.meta.env.BASE_URL}images/portrait.webp`}
                   alt="Pankaj Kumar Verma"
                   width={360}
                   height={480}

@@ -19,7 +19,7 @@ export function WorkspaceBanner() {
         style={{ scale: imgScale, x: imgX }}
       >
         <img
-          src={`${import.meta.env.BASE_URL}images/workspace.png`}
+          src={`${import.meta.env.BASE_URL}images/workspace.webp`}
           alt="Developer workspace"
           width={1200}
           height={900}

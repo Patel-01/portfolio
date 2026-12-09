@@ -85,7 +85,7 @@ export function About() {
               }}
             >
               <img
-                src={`${import.meta.env.BASE_URL}images/workspace.png`}
+                src={`${import.meta.env.BASE_URL}images/workspace.webp`}
                 alt="Pankaj's workspace"
                 width={800}
                 height={600}

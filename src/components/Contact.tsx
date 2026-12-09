@@ -25,7 +25,7 @@ export function Contact() {
       <div ref={imgRef} className="absolute inset-0 pointer-events-none overflow-hidden">
         <motion.div className="absolute inset-0" style={{ y: imgY }}>
           <img
-            src={`${import.meta.env.BASE_URL}images/outdoor.png`}
+            src={`${import.meta.env.BASE_URL}images/outdoor.webp`}
             alt=""
             aria-hidden
             width={1200}
