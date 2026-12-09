@@ -10,6 +10,10 @@ const categoryColors: Record<string, string> = {
   'DevOps': '#34D399',
   'Payments': '#F472B6',
   'Testing': '#60A5FA',
+  'Languages': '#F97316',
+  'Mobile': '#F472B6',
+  'Integrations': '#38BDF8',
+  'Testing & Security': '#60A5FA',
 }
 
 export function Skills() {
@@ -90,7 +94,7 @@ export function Skills() {
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-4 flex flex-wrap items-center gap-2"
         >
-          <span className="text-xs text-fg-subtle font-medium mr-1">Badges:</span>
+          <span className="text-xs text-fg-subtle font-medium mr-1">Certifications, internships & badges:</span>
           {resume.certifications.map(cert => (
             <span
               key={cert}

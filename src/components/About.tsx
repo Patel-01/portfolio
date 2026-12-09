@@ -100,7 +100,7 @@ export function About() {
                 }}
               />
               <div className="absolute bottom-4 left-5 right-5 flex items-end justify-between">
-                <span className="text-white/60 text-xs font-mono">Bengaluru, 2026</span>
+                <span className="text-white/60 text-xs font-mono">Greater Noida, 2026</span>
                 <span className="text-white/40 text-xs font-mono">@patel-world</span>
               </div>
             </div>
