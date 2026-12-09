@@ -38,6 +38,7 @@ const typeColors: Record<string, string> = {
   'Consumer': '#F97316',
   'HealthTech': '#38BDF8',
   'Contract': '#FBBF24',
+  'SaaS': '#A78BFA',
 }
 
 function use3DTilt() {

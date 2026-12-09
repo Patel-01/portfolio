@@ -62,7 +62,7 @@ export function WorkspaceBanner() {
             <span className="grad-text">meets craft.</span>
           </h3>
           <p className="text-fg-muted text-sm leading-relaxed">
-            Full-stack engineer in Bengaluru — building products since 2019,
+            Full-stack engineer in Greater Noida — building products since 2019,
             shipping across AI platforms, mobile marketplaces, and cloud systems.
           </p>
         </motion.div>
