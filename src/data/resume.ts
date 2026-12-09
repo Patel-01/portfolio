@@ -204,8 +204,8 @@ export const resume = {
       logo: null as string | null,
       description: 'Drops AI-assisted code review comments directly on every pull request. Zero config integration.',
       contribution: 'Author.',
-      stack: ['GitHub Actions', 'AI APIs', 'TypeScript'],
-      link: 'https://github.com/Patel-world',
+      stack: ['GitHub Actions', 'AI APIs', 'Shell'],
+      link: 'https://github.com/Patel-world/automated-ai-code-review',
       prs: null,
     },
     {
