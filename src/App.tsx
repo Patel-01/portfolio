@@ -7,6 +7,7 @@ import { About } from './components/About'
 import { WorkspaceBanner } from './components/WorkspaceBanner'
 import { Experience } from './components/Experience'
 import { Projects } from './components/Projects'
+import { CaseStudies } from './components/CaseStudies'
 import { Skills } from './components/Skills'
 import { Testimonials } from './components/Testimonials'
 import { Contact } from './components/Contact'
@@ -98,6 +99,7 @@ export default function App() {
           <WorkspaceBanner />
           <Experience />
           <Projects />
+          <CaseStudies />
           <Testimonials />
           <Skills />
           <Contact />

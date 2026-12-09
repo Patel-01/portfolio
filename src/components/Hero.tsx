@@ -105,7 +105,7 @@ export function Hero() {
                   className="w-1.5 h-1.5 rounded-full bg-mint flex-shrink-0"
                   style={{ animation: 'pulse 2.2s ease infinite' }}
                 />
-                Open to new roles
+                Open to senior full-stack roles · Immediate joiner
               </span>
             </motion.div>
 
