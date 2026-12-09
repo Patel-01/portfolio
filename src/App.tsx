@@ -98,8 +98,8 @@ export default function App() {
           <About />
           <WorkspaceBanner />
           <Experience />
-          <Projects />
           <CaseStudies />
+          <Projects />
           <Testimonials />
           <Skills />
           <Contact />

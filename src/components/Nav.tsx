@@ -5,9 +5,9 @@ import { resume } from '../data/resume'
 import { RollText } from './cinematic'
 
 const links = [
-  { label: 'Work', href: '#projects' },
-  { label: 'Case studies', href: '#case-studies' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Case studies', href: '#case-studies' },
+  { label: 'Work', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ]

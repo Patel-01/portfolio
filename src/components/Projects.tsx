@@ -128,7 +128,7 @@ function ProjectCard({
         {project.prs !== null && (
           <span className="flex items-center gap-1 text-xs text-fg-muted">
             <GitPullRequest size={11} style={{ color: project.color }} />
-            {project.prs} PRs
+            {project.prs}+ PRs
           </span>
         )}
         <div className="flex flex-wrap gap-1.5">

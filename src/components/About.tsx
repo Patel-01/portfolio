@@ -5,18 +5,18 @@ import { RevealHeading, ScrollReadText } from './cinematic'
 const traits = [
   {
     num: '01',
-    title: 'Product-minded engineer',
-    body: "I build for outcomes, not tickets. Whether it's a full marketplace from scratch or an AI incident-investigation platform, I keep the user in mind.",
+    title: 'End-to-end ownership',
+    body: 'From React and React Native front ends to Node.js and Python APIs, Redis and BullMQ workers, and Docker, Kubernetes and Fastlane pipelines.',
   },
   {
     num: '02',
-    title: 'Full-stack depth',
-    body: 'React Native to Python workers to CI/CD pipelines. I work across the whole system without handoff delays.',
+    title: 'Production reliability',
+    body: 'Idempotent webhooks and payment flows, dead-letter queues with replay, signature-verified Stripe webhooks, and an IDOR security sweep across 6+ route groups.',
   },
   {
     num: '03',
-    title: 'High throughput',
-    body: 'I move fast without cutting corners — reviewing code carefully and shipping daily. Throughput matters, so does quality.',
+    title: 'Practical AI',
+    body: 'ReAct agents, embeddings with vector search and LLM reranking — with prompts versioned in Langfuse and scores that cite their evidence.',
   },
 ]
 

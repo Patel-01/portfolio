@@ -63,7 +63,7 @@ export function Contact() {
               something great.
             </RevealHeading>
             <p className="text-fg-muted max-w-md mx-auto leading-relaxed">
-              Open to full-time roles, freelance, and interesting engineering collaborations.
+              Open to full-time senior full-stack roles. Immediate joiner, based in Greater Noida.
             </p>
           </motion.div>
 

@@ -259,7 +259,7 @@ export function Hero() {
                 className="absolute -bottom-5 -left-10 glass-card px-5 py-3"
                 style={{ backdropFilter: 'blur(20px)' }}
               >
-                <div className="text-2xl font-black grad-text leading-none">342</div>
+                <div className="text-2xl font-black grad-text leading-none">340+</div>
                 <div className="text-xs text-fg-muted mt-0.5">PRs — Recco alone</div>
               </motion.div>
             </motion.div>

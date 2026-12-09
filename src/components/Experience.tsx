@@ -361,9 +361,12 @@ export function Experience() {
           <span className="text-violet text-[13px] font-bold mb-3 block tracking-wide uppercase">
             <ScrambleText text="Experience" trigger="inView" />
           </span>
-          <RevealHeading weight={700} className="text-4xl font-bold text-fg mb-12 leading-tight">
+          <RevealHeading weight={700} className="text-4xl font-bold text-fg mb-4 leading-tight">
             Where I've shipped.
           </RevealHeading>
+          <p className="text-fg-muted text-sm leading-relaxed max-w-2xl mb-12">
+            Software Engineer at Better Software (Jalan Technologies), Nov 2022 – Aug 2026. Each role below is a client engagement; Recco was my main product, and the shorter engagements ran alongside it.
+          </p>
         </motion.div>
 
         {/* Spine + roles */}

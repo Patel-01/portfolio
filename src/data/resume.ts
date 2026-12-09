@@ -1,8 +1,8 @@
 export const resume = {
   name: 'Pankaj Kumar Verma',
   title: 'Full-Stack Engineer',
-  tagline: 'AI + mobile products, shipped. 342 PRs on Recco alone.',
-  bio: `Full-stack engineer with nearly 4 years of professional experience. I've built AI features, APIs and mobile apps that shipped to the App Store and Google Play, and contributed to AI platforms used by engineering teams.`,
+  tagline: 'AI + mobile products, shipped. 340+ PRs on Recco alone.',
+  bio: `Full-stack engineer (React, Node.js, Python, React Native) with nearly 4 years of professional experience. I've built AI features, APIs and mobile apps that shipped to the App Store and Google Play, and contributed to AI platforms used by engineering teams.`,
   aboutBio: `I work best when I own a problem end-to-end. Not just my layer of the stack — the whole thing. I've shipped production apps alone and in teams: marketplace flows, real-time sync, auth systems, CI pipelines, and AI integrations. Across Better Software projects I also improved the shared CI/CD workflows and reviewed teammates' pull requests. I'm looking for a product-focused engineering team that values technical depth and fast iteration.`,
   location: 'Greater Noida, India',
   email: 'patel.dp2024@gmail.com',
@@ -158,7 +158,7 @@ export const resume = {
       contribution: 'Core engineer across the Node.js API, React Native app and React employer web app; built Recco AI end to end.',
       stack: ['React Native', 'Node.js', 'Stripe Connect', 'OpenAI', 'Gemini', 'MongoDB'],
       link: 'https://reccojoy.com',
-      prs: 342,
+      prs: 340,
     },
     {
       title: 'Operate',
@@ -286,7 +286,7 @@ export const resume = {
       type: 'Python',
       color: '#34D399',
       logo: null as string | null,
-      description: 'Idempotent webhook ingestion service on FastAPI and Pydantic that deduplicates repeated deliveries with idempotency keys. Django and Django REST Framework apps with JWT login, email verification, surveys and quizzes.',
+      description: 'Idempotent webhook ingestion service on FastAPI and Pydantic that deduplicates repeated deliveries with idempotency keys. Django REST Framework APIs with JWT auth and email verification.',
       contribution: 'Built solo.',
       stack: ['Python', 'FastAPI', 'Pydantic', 'Django', 'DRF', 'JWT'],
       link: null as string | null,
@@ -318,7 +318,7 @@ export const resume = {
       ],
       results: [
         { value: '36', label: 'merged PRs to ship Recco AI (v2.2.0 / v2.2.1)' },
-        { value: '340', label: 'merged PRs on Recco overall' },
+        { value: '340+', label: 'merged PRs on Recco overall' },
         { value: '~95', label: 'REST endpoints added' },
         { value: '0–100', label: 'match score with cited evidence' },
       ],
